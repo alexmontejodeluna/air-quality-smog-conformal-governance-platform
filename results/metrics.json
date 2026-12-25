@@ -1,0 +1,1444 @@
+{
+  "platform": "air-quality-smog-conformal-governance-platform",
+  "version": "1.0.0",
+  "author": "Alejandro Montejo de Luna",
+  "dataset_name": "UCI #501 Beijing Multi-Site Air Quality",
+  "dataset_doi": "10.24432/C5RK5G",
+  "synthetic_rows": 0,
+  "elapsed_seconds": 30.16,
+  "dataset": {
+    "bronze_rows": 420768,
+    "gold_causal_rows": 396095,
+    "quarantined_missing_pm25": 8739,
+    "quarantined_missing_pct": 2.08,
+    "negative_pm25_rows": 0,
+    "bronze_red_alert_rows": 63412,
+    "bronze_red_alert_pct": 15.39,
+    "forward_filled_copollutant_cells": 39264,
+    "by_year_bronze": {
+      "2013": 88128,
+      "2014": 105120,
+      "2015": 105120,
+      "2016": 105408,
+      "2017": 16992
+    },
+    "splits": {
+      "train": {
+        "rows": 281408,
+        "red_alerts": 45504,
+        "prevalence_pct": 16.17
+      },
+      "cal": {
+        "rows": 48925,
+        "red_alerts": 4452,
+        "prevalence_pct": 9.1
+      },
+      "test": {
+        "rows": 65762,
+        "red_alerts": 11153,
+        "prevalence_pct": 16.96
+      }
+    },
+    "stations": [
+      {
+        "station": "Aotizhongxin",
+        "zone": "urban",
+        "total_rows": 35064,
+        "missing_pm25": 925,
+        "missing_pct": 2.64,
+        "red_alert_rows": 5574,
+        "red_alert_pct": 16.33,
+        "mean_pm25": 82.77,
+        "p95_pm25": 248.0,
+        "max_pm25": 898.0
+      },
+      {
+        "station": "Changping",
+        "zone": "suburban",
+        "total_rows": 35064,
+        "missing_pm25": 774,
+        "missing_pct": 2.21,
+        "red_alert_rows": 4433,
+        "red_alert_pct": 12.93,
+        "mean_pm25": 71.1,
+        "p95_pm25": 222.0,
+        "max_pm25": 882.0
+      },
+      {
+        "station": "Dingling",
+        "zone": "suburban",
+        "total_rows": 35064,
+        "missing_pm25": 779,
+        "missing_pct": 2.22,
+        "red_alert_rows": 4035,
+        "red_alert_pct": 11.77,
+        "mean_pm25": 65.99,
+        "p95_pm25": 215.0,
+        "max_pm25": 881.0
+      },
+      {
+        "station": "Dongsi",
+        "zone": "urban",
+        "total_rows": 35064,
+        "missing_pm25": 750,
+        "missing_pct": 2.14,
+        "red_alert_rows": 6005,
+        "red_alert_pct": 17.5,
+        "mean_pm25": 86.19,
+        "p95_pm25": 260.0,
+        "max_pm25": 737.0
+      },
+      {
+        "station": "Guanyuan",
+        "zone": "urban",
+        "total_rows": 35064,
+        "missing_pm25": 616,
+        "missing_pct": 1.76,
+        "red_alert_rows": 5507,
+        "red_alert_pct": 15.99,
+        "mean_pm25": 82.93,
+        "p95_pm25": 243.0,
+        "max_pm25": 680.0
+      },
+      {
+        "station": "Gucheng",
+        "zone": "urban",
+        "total_rows": 35064,
+        "missing_pm25": 646,
+        "missing_pct": 1.84,
+        "red_alert_rows": 5518,
+        "red_alert_pct": 16.03,
+        "mean_pm25": 83.85,
+        "p95_pm25": 247.0,
+        "max_pm25": 770.0
+      },
+      {
+        "station": "Huairou",
+        "zone": "suburban",
+        "total_rows": 35064,
+        "missing_pm25": 953,
+        "missing_pct": 2.72,
+        "red_alert_rows": 4162,
+        "red_alert_pct": 12.2,
+        "mean_pm25": 69.63,
+        "p95_pm25": 216.0,
+        "max_pm25": 762.0
+      },
+      {
+        "station": "Nongzhanguan",
+        "zone": "urban",
+        "total_rows": 35064,
+        "missing_pm25": 628,
+        "missing_pct": 1.79,
+        "red_alert_rows": 5859,
+        "red_alert_pct": 17.01,
+        "mean_pm25": 84.84,
+        "p95_pm25": 260.0,
+        "max_pm25": 844.0
+      },
+      {
+        "station": "Shunyi",
+        "zone": "suburban",
+        "total_rows": 35064,
+        "missing_pm25": 913,
+        "missing_pct": 2.6,
+        "red_alert_rows": 5290,
+        "red_alert_pct": 15.49,
+        "mean_pm25": 79.49,
+        "p95_pm25": 242.0,
+        "max_pm25": 941.0
+      },
+      {
+        "station": "Tiantan",
+        "zone": "urban",
+        "total_rows": 35064,
+        "missing_pm25": 677,
+        "missing_pct": 1.93,
+        "red_alert_rows": 5516,
+        "red_alert_pct": 16.04,
+        "mean_pm25": 82.16,
+        "p95_pm25": 243.7,
+        "max_pm25": 821.0
+      },
+      {
+        "station": "Wanliu",
+        "zone": "urban",
+        "total_rows": 35064,
+        "missing_pm25": 382,
+        "missing_pct": 1.09,
+        "red_alert_rows": 5726,
+        "red_alert_pct": 16.51,
+        "mean_pm25": 83.37,
+        "p95_pm25": 247.0,
+        "max_pm25": 957.0
+      },
+      {
+        "station": "Wanshouxigong",
+        "zone": "urban",
+        "total_rows": 35064,
+        "missing_pm25": 696,
+        "missing_pct": 1.98,
+        "red_alert_rows": 5787,
+        "red_alert_pct": 16.84,
+        "mean_pm25": 85.02,
+        "p95_pm25": 256.0,
+        "max_pm25": 999.0
+      }
+    ],
+    "urban_stations": [
+      "Aotizhongxin",
+      "Dongsi",
+      "Guanyuan",
+      "Gucheng",
+      "Nongzhanguan",
+      "Tiantan",
+      "Wanliu",
+      "Wanshouxigong"
+    ],
+    "suburban_stations": [
+      "Changping",
+      "Dingling",
+      "Huairou",
+      "Shunyi"
+    ],
+    "features_clean": [
+      "pm25_t0",
+      "pm10_t0",
+      "so2_t0",
+      "no2_t0",
+      "co_t0",
+      "o3_t0",
+      "temp_t0",
+      "pres_t0",
+      "dewp_t0",
+      "dewpoint_spread",
+      "rain_t0",
+      "wspm_t0",
+      "wd_sin",
+      "wd_cos",
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "pm25_lag6h",
+      "pm25_lag24h",
+      "pm25_delta6h",
+      "pm25_roll6h_mean",
+      "is_urban"
+    ],
+    "features_leak": [
+      "pm25_t0",
+      "pm10_t0",
+      "so2_t0",
+      "no2_t0",
+      "co_t0",
+      "o3_t0",
+      "temp_t0",
+      "pres_t0",
+      "dewp_t0",
+      "dewpoint_spread",
+      "rain_t0",
+      "wspm_t0",
+      "wd_sin",
+      "wd_cos",
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "pm25_lag6h",
+      "pm25_lag24h",
+      "pm25_delta6h",
+      "pm25_roll6h_mean",
+      "is_urban",
+      "pm10_t6",
+      "co_t6",
+      "no2_t6"
+    ],
+    "features_meteo": [
+      "temp_t0",
+      "pres_t0",
+      "dewp_t0",
+      "dewpoint_spread",
+      "rain_t0",
+      "wspm_t0",
+      "wd_sin",
+      "wd_cos",
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "is_urban"
+    ],
+    "zip_sha256": "b04da438b2f331ac0ffd45aebdfec0d20d2367feb5f6948c4b1f7ce1191e33c4",
+    "zip_bytes": 8192212
+  },
+  "sql_assertions": [
+    {
+      "name": "bronze_total_rows_420768",
+      "value": 420768,
+      "passed": true
+    },
+    {
+      "name": "twelve_stations_35064_each",
+      "value": "12 stations (35064-35064)",
+      "passed": true
+    },
+    {
+      "name": "silver_outages_8739",
+      "value": 8739,
+      "passed": true
+    },
+    {
+      "name": "bronze_red_alerts_63412",
+      "value": 63412,
+      "passed": true
+    },
+    {
+      "name": "zero_negative_pm25",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "name": "gold_causal_gt_370000",
+      "value": 396095,
+      "passed": true
+    },
+    {
+      "name": "strict_chronological_splits",
+      "value": "tr<=2015-12-31 23:00 < cal(2016-01-01 00:00..2016-06-30 23:00) < te>=2016-07-01 00:00",
+      "passed": true
+    },
+    {
+      "name": "zones_8_urban_4_suburban",
+      "value": "8+4=12",
+      "passed": true
+    }
+  ],
+  "benchmark": {
+    "models": {
+      "same_hour_copollutant_trap": {
+        "roc_auc": 0.9908,
+        "pr_auc": 0.9612,
+        "brier": 0.0271,
+        "ece": 0.0098,
+        "tpr": 0.8525,
+        "fpr": 0.0139,
+        "precision": 0.9263,
+        "f1": 0.8879,
+        "selection_rate": 0.1561,
+        "tp": 9508,
+        "fp": 757,
+        "fn": 1645,
+        "tn": 53852
+      },
+      "persistence_t0": {
+        "roc_auc": 0.9259,
+        "pr_auc": 0.7418,
+        "brier": 0.0789,
+        "ece": 0.0729,
+        "tpr": 0.7089,
+        "fpr": 0.0609,
+        "precision": 0.704,
+        "f1": 0.7064,
+        "selection_rate": 0.1708,
+        "tp": 7906,
+        "fp": 3324,
+        "fn": 3247,
+        "tn": 51285
+      },
+      "meteorology_only_irls": {
+        "roc_auc": 0.8823,
+        "pr_auc": 0.5998,
+        "brier": 0.0946,
+        "ece": 0.037,
+        "tpr": 0.4558,
+        "fpr": 0.0434,
+        "precision": 0.6822,
+        "f1": 0.5464,
+        "selection_rate": 0.1133,
+        "tp": 5083,
+        "fp": 2368,
+        "fn": 6070,
+        "tn": 52241
+      },
+      "causal_6h_irls_clean": {
+        "roc_auc": 0.9343,
+        "pr_auc": 0.7633,
+        "brier": 0.0726,
+        "ece": 0.0327,
+        "tpr": 0.5236,
+        "fpr": 0.025,
+        "precision": 0.8104,
+        "f1": 0.6362,
+        "selection_rate": 0.1096,
+        "tp": 5840,
+        "fp": 1366,
+        "fn": 5313,
+        "tn": 53243
+      },
+      "causal_6h_gbt_raw": {
+        "roc_auc": 0.9407,
+        "pr_auc": 0.7736,
+        "brier": 0.0674,
+        "ece": 0.0147,
+        "tpr": 0.7195,
+        "fpr": 0.052,
+        "precision": 0.7387,
+        "f1": 0.729,
+        "selection_rate": 0.1652,
+        "tp": 8025,
+        "fp": 2839,
+        "fn": 3128,
+        "tn": 51770
+      },
+      "causal_6h_gbt_platt": {
+        "roc_auc": 0.9407,
+        "pr_auc": 0.7736,
+        "brier": 0.0671,
+        "ece": 0.0135,
+        "tpr": 0.6677,
+        "fpr": 0.0416,
+        "precision": 0.7662,
+        "f1": 0.7136,
+        "selection_rate": 0.1478,
+        "tp": 7447,
+        "fp": 2273,
+        "fn": 3706,
+        "tn": 52336
+      },
+      "causal_6h_gbt_pava": {
+        "roc_auc": 0.9407,
+        "pr_auc": 0.7716,
+        "brier": 0.0673,
+        "ece": 0.0117,
+        "tpr": 0.6617,
+        "fpr": 0.0402,
+        "precision": 0.7708,
+        "f1": 0.7121,
+        "selection_rate": 0.1456,
+        "tp": 7380,
+        "fp": 2194,
+        "fn": 3773,
+        "tn": 52415
+      }
+    },
+    "leakage_audit": {
+      "trap_features": [
+        "pm10_t6",
+        "co_t6",
+        "no2_t6"
+      ],
+      "roc_inflation_vs_clean_irls": 0.0565,
+      "pr_inflation_vs_clean_irls": 0.1979,
+      "description": "Same-hour co-pollutants at t+6h inflate apparent forecast skill because PM10, CO, and NO2 co-vary with target PM2.5(t+6h) during thermal inversions and are unavailable at issuance time t0."
+    },
+    "calibration_curves": {
+      "raw": [
+        {
+          "bin_center": 0.05,
+          "mean_pred": 0.0201,
+          "empirical_rate": 0.0186,
+          "count": 43417
+        },
+        {
+          "bin_center": 0.15,
+          "mean_pred": 0.1449,
+          "empirical_rate": 0.0992,
+          "count": 4545
+        },
+        {
+          "bin_center": 0.25,
+          "mean_pred": 0.2467,
+          "empirical_rate": 0.1817,
+          "count": 2840
+        },
+        {
+          "bin_center": 0.35,
+          "mean_pred": 0.347,
+          "empirical_rate": 0.2643,
+          "count": 2255
+        },
+        {
+          "bin_center": 0.45,
+          "mean_pred": 0.4493,
+          "empirical_rate": 0.4106,
+          "count": 1841
+        },
+        {
+          "bin_center": 0.55,
+          "mean_pred": 0.5489,
+          "empirical_rate": 0.5071,
+          "count": 1830
+        },
+        {
+          "bin_center": 0.65,
+          "mean_pred": 0.6529,
+          "empirical_rate": 0.6539,
+          "count": 1858
+        },
+        {
+          "bin_center": 0.75,
+          "mean_pred": 0.7581,
+          "empirical_rate": 0.7616,
+          "count": 3415
+        },
+        {
+          "bin_center": 0.85,
+          "mean_pred": 0.8369,
+          "empirical_rate": 0.8713,
+          "count": 3691
+        },
+        {
+          "bin_center": 0.95,
+          "mean_pred": 0.9084,
+          "empirical_rate": 0.9286,
+          "count": 70
+        }
+      ],
+      "platt": [
+        {
+          "bin_center": 0.05,
+          "mean_pred": 0.016,
+          "empirical_rate": 0.0215,
+          "count": 45612
+        },
+        {
+          "bin_center": 0.15,
+          "mean_pred": 0.1446,
+          "empirical_rate": 0.14,
+          "count": 4137
+        },
+        {
+          "bin_center": 0.25,
+          "mean_pred": 0.2478,
+          "empirical_rate": 0.236,
+          "count": 2644
+        },
+        {
+          "bin_center": 0.35,
+          "mean_pred": 0.349,
+          "empirical_rate": 0.366,
+          "count": 1926
+        },
+        {
+          "bin_center": 0.45,
+          "mean_pred": 0.4494,
+          "empirical_rate": 0.4748,
+          "count": 1723
+        },
+        {
+          "bin_center": 0.55,
+          "mean_pred": 0.5511,
+          "empirical_rate": 0.5743,
+          "count": 1602
+        },
+        {
+          "bin_center": 0.65,
+          "mean_pred": 0.6525,
+          "empirical_rate": 0.695,
+          "count": 1833
+        },
+        {
+          "bin_center": 0.75,
+          "mean_pred": 0.756,
+          "empirical_rate": 0.7982,
+          "count": 3989
+        },
+        {
+          "bin_center": 0.85,
+          "mean_pred": 0.8345,
+          "empirical_rate": 0.9004,
+          "count": 2278
+        },
+        {
+          "bin_center": 0.95,
+          "mean_pred": 0.9051,
+          "empirical_rate": 1.0,
+          "count": 18
+        }
+      ],
+      "pava": [
+        {
+          "bin_center": 0.05,
+          "mean_pred": 0.0163,
+          "empirical_rate": 0.0216,
+          "count": 45671
+        },
+        {
+          "bin_center": 0.15,
+          "mean_pred": 0.1466,
+          "empirical_rate": 0.1457,
+          "count": 4537
+        },
+        {
+          "bin_center": 0.25,
+          "mean_pred": 0.2448,
+          "empirical_rate": 0.2491,
+          "count": 2377
+        },
+        {
+          "bin_center": 0.35,
+          "mean_pred": 0.3484,
+          "empirical_rate": 0.3529,
+          "count": 1363
+        },
+        {
+          "bin_center": 0.45,
+          "mean_pred": 0.4481,
+          "empirical_rate": 0.4701,
+          "count": 2240
+        },
+        {
+          "bin_center": 0.55,
+          "mean_pred": 0.5476,
+          "empirical_rate": 0.6367,
+          "count": 2868
+        },
+        {
+          "bin_center": 0.65,
+          "mean_pred": 0.6511,
+          "empirical_rate": 0.7272,
+          "count": 1173
+        },
+        {
+          "bin_center": 0.75,
+          "mean_pred": 0.7508,
+          "empirical_rate": 0.7834,
+          "count": 1302
+        },
+        {
+          "bin_center": 0.85,
+          "mean_pred": 0.8625,
+          "empirical_rate": 0.87,
+          "count": 4231
+        }
+      ]
+    },
+    "conformal": {
+      "marginal": {
+        "alpha": 0.1,
+        "target_coverage": 0.9,
+        "mondrian": false,
+        "q0": 0.3083,
+        "q1": 0.3083,
+        "marginal_coverage": 0.8476,
+        "coverage_y0": 0.9218,
+        "coverage_y1": 0.484,
+        "abstain_hitl_pct": 0.0,
+        "empty_set_pct": 10.2,
+        "avg_set_size": 0.898
+      },
+      "mondrian": {
+        "alpha": 0.1,
+        "target_coverage": 0.9,
+        "mondrian": true,
+        "q0": 0.1501,
+        "q1": 0.9338,
+        "marginal_coverage": 0.8685,
+        "coverage_y0": 0.8561,
+        "coverage_y1": 0.9295,
+        "abstain_hitl_pct": 7.38,
+        "empty_set_pct": 0.0,
+        "avg_set_size": 1.0738
+      },
+      "by_zone_mondrian": {
+        "urban": {
+          "alpha": 0.1,
+          "target_coverage": 0.9,
+          "mondrian": true,
+          "q0": 0.1501,
+          "q1": 0.9338,
+          "marginal_coverage": 0.8633,
+          "coverage_y0": 0.8479,
+          "coverage_y1": 0.9299,
+          "abstain_hitl_pct": 7.79,
+          "empty_set_pct": 0.0,
+          "avg_set_size": 1.0779
+        },
+        "suburban": {
+          "alpha": 0.1,
+          "target_coverage": 0.9,
+          "mondrian": true,
+          "q0": 0.1501,
+          "q1": 0.9338,
+          "marginal_coverage": 0.8792,
+          "coverage_y0": 0.8716,
+          "coverage_y1": 0.9284,
+          "abstain_hitl_pct": 6.55,
+          "empty_set_pct": 0.0,
+          "avg_set_size": 1.0655
+        }
+      }
+    },
+    "seasonal": {
+      "winter_nov_feb": {
+        "rows": 33215,
+        "prevalence_pct": 26.44,
+        "gbt_platt": {
+          "roc_auc": 0.9226,
+          "pr_auc": 0.7973,
+          "brier": 0.0965,
+          "ece": 0.0271,
+          "tpr": 0.7109,
+          "fpr": 0.0762,
+          "precision": 0.7703,
+          "f1": 0.7394,
+          "selection_rate": 0.244,
+          "tp": 6242,
+          "fp": 1861,
+          "fn": 2539,
+          "tn": 22573
+        }
+      },
+      "non_winter_mar_oct": {
+        "rows": 32547,
+        "prevalence_pct": 7.29,
+        "gbt_platt": {
+          "roc_auc": 0.9506,
+          "pr_auc": 0.6945,
+          "brier": 0.0371,
+          "ece": 0.015,
+          "tpr": 0.508,
+          "fpr": 0.0137,
+          "precision": 0.7452,
+          "f1": 0.6042,
+          "selection_rate": 0.0497,
+          "tp": 1205,
+          "fp": 412,
+          "fn": 1167,
+          "tn": 29763
+        }
+      }
+    },
+    "expanding_backtest": [
+      {
+        "roc_auc": 0.9356,
+        "pr_auc": 0.7564,
+        "brier": 0.073,
+        "ece": 0.0174,
+        "tpr": 0.5961,
+        "fpr": 0.0407,
+        "precision": 0.7527,
+        "f1": 0.6653,
+        "selection_rate": 0.1362,
+        "tp": 10018,
+        "fp": 3292,
+        "fn": 6787,
+        "tn": 77610,
+        "period": "2014",
+        "train_rows": 85336,
+        "test_rows": 97707,
+        "prevalence_pct": 17.2
+      },
+      {
+        "roc_auc": 0.9417,
+        "pr_auc": 0.7465,
+        "brier": 0.065,
+        "ece": 0.0107,
+        "tpr": 0.6508,
+        "fpr": 0.0403,
+        "precision": 0.749,
+        "f1": 0.6965,
+        "selection_rate": 0.1357,
+        "tp": 9996,
+        "fp": 3349,
+        "fn": 5363,
+        "tn": 79657,
+        "period": "2015",
+        "train_rows": 183043,
+        "test_rows": 98365,
+        "prevalence_pct": 15.61
+      },
+      {
+        "roc_auc": 0.9409,
+        "pr_auc": 0.7433,
+        "brier": 0.0591,
+        "ece": 0.0157,
+        "tpr": 0.6682,
+        "fpr": 0.0401,
+        "precision": 0.7241,
+        "f1": 0.6951,
+        "selection_rate": 0.1256,
+        "tp": 10428,
+        "fp": 3973,
+        "fn": 5177,
+        "tn": 95109,
+        "period": "2016-2017",
+        "train_rows": 281408,
+        "test_rows": 114687,
+        "prevalence_pct": 13.61
+      }
+    ],
+    "spatial_leave4out": {
+      "urban_train_rows": 188140,
+      "urban_test": {
+        "roc_auc": 0.9381,
+        "pr_auc": 0.7936,
+        "brier": 0.0717,
+        "ece": 0.0185,
+        "tpr": 0.6737,
+        "fpr": 0.041,
+        "precision": 0.7912,
+        "f1": 0.7277,
+        "selection_rate": 0.1597,
+        "tp": 5555,
+        "fp": 1466,
+        "fn": 2691,
+        "tn": 34256
+      },
+      "suburban_raw": {
+        "roc_auc": 0.9447,
+        "pr_auc": 0.721,
+        "brier": 0.0596,
+        "ece": 0.0165,
+        "tpr": 0.689,
+        "fpr": 0.0445,
+        "precision": 0.7043,
+        "f1": 0.6966,
+        "selection_rate": 0.1305,
+        "tp": 2003,
+        "fp": 841,
+        "fn": 904,
+        "tn": 18046
+      },
+      "suburban_urban_platt": {
+        "roc_auc": 0.9447,
+        "pr_auc": 0.721,
+        "brier": 0.059,
+        "ece": 0.0069,
+        "tpr": 0.6233,
+        "fpr": 0.0349,
+        "precision": 0.733,
+        "f1": 0.6737,
+        "selection_rate": 0.1134,
+        "tp": 1812,
+        "fp": 660,
+        "fn": 1095,
+        "tn": 18227
+      },
+      "suburban_local_platt": {
+        "roc_auc": 0.9447,
+        "pr_auc": 0.721,
+        "brier": 0.059,
+        "ece": 0.0075,
+        "tpr": 0.6223,
+        "fpr": 0.0346,
+        "precision": 0.7348,
+        "f1": 0.6739,
+        "selection_rate": 0.113,
+        "tp": 1809,
+        "fp": 653,
+        "fn": 1098,
+        "tn": 18234
+      },
+      "suburban_prevalence_pct": 13.34,
+      "urban_prevalence_pct": 18.75,
+      "suburban_roc_gap": 0.0066,
+      "suburban_local_platt_ece_change_pct": 54.5,
+      "by_suburban_station": {
+        "Changping": {
+          "roc_auc": 0.9543,
+          "pr_auc": 0.7546,
+          "brier": 0.0551,
+          "ece": 0.0134,
+          "tpr": 0.6381,
+          "fpr": 0.0317,
+          "precision": 0.7628,
+          "f1": 0.6949,
+          "selection_rate": 0.1152,
+          "tp": 492,
+          "fp": 153,
+          "fn": 279,
+          "tn": 4674
+        },
+        "Dingling": {
+          "roc_auc": 0.9528,
+          "pr_auc": 0.6819,
+          "brier": 0.0528,
+          "ece": 0.0151,
+          "tpr": 0.633,
+          "fpr": 0.0333,
+          "precision": 0.7156,
+          "f1": 0.6718,
+          "selection_rate": 0.1033,
+          "tp": 395,
+          "fp": 157,
+          "fn": 229,
+          "tn": 4564
+        },
+        "Huairou": {
+          "roc_auc": 0.9424,
+          "pr_auc": 0.7019,
+          "brier": 0.0547,
+          "ece": 0.0124,
+          "tpr": 0.6117,
+          "fpr": 0.0302,
+          "precision": 0.7284,
+          "f1": 0.665,
+          "selection_rate": 0.0981,
+          "tp": 397,
+          "fp": 148,
+          "fn": 252,
+          "tn": 4756
+        },
+        "Shunyi": {
+          "roc_auc": 0.9285,
+          "pr_auc": 0.7419,
+          "brier": 0.0738,
+          "ece": 0.0205,
+          "tpr": 0.6083,
+          "fpr": 0.044,
+          "precision": 0.7292,
+          "f1": 0.6633,
+          "selection_rate": 0.1359,
+          "tp": 525,
+          "fp": 195,
+          "fn": 338,
+          "tn": 4240
+        }
+      }
+    }
+  },
+  "health_economics": {
+    "illustrative_disclaimer": "Tarifas operativas ilustrativas alineadas con la filosofia preventiva de la Directiva (UE) 2024/2881 y las guias OMS AQG; no representan liquidaciones oficiales.",
+    "assumptions": {
+      "fn_exposure_cost_eur_per_h": 1200.0,
+      "fp_mitigation_cost_eur_per_h": 140.0,
+      "hitl_review_cost_eur_per_h": 25.0,
+      "hitl_catch_rate": 0.65,
+      "hitl_fp_confirm_rate": 0.2,
+      "bayes_optimal_threshold": 0.1045,
+      "test_hours": 65762,
+      "test_red_alert_hours": 11153
+    },
+    "policies": {
+      "no_warning": {
+        "total_cost_eur": 13383600.0,
+        "fn_cost_eur": 13383600.0,
+        "fp_cost_eur": 0.0,
+        "hitl_cost_eur": 0.0,
+        "catch_rate_pct": 0.0,
+        "missed_hours": 11153.0,
+        "false_alert_hours": 0.0,
+        "hitl_hours": 0,
+        "direct_alert_hours": 0,
+        "hitl_pct": 0.0,
+        "savings_vs_none_pct": 0.0,
+        "savings_vs_none_eur": 0.0
+      },
+      "always_mitigate": {
+        "total_cost_eur": 7645260.0,
+        "fn_cost_eur": 0.0,
+        "fp_cost_eur": 7645260.0,
+        "hitl_cost_eur": 0.0,
+        "catch_rate_pct": 100.0,
+        "missed_hours": 0.0,
+        "false_alert_hours": 54609.0,
+        "hitl_hours": 0,
+        "direct_alert_hours": 65762,
+        "hitl_pct": 0.0,
+        "savings_vs_none_pct": 42.88,
+        "savings_vs_none_eur": 5738340.0
+      },
+      "persistence_t0": {
+        "total_cost_eur": 4361760.0,
+        "fn_cost_eur": 3896400.0,
+        "fp_cost_eur": 465360.0,
+        "hitl_cost_eur": 0.0,
+        "catch_rate_pct": 70.89,
+        "missed_hours": 3247.0,
+        "false_alert_hours": 3324.0,
+        "hitl_hours": 0,
+        "direct_alert_hours": 11230,
+        "hitl_pct": 0.0,
+        "savings_vs_none_pct": 67.41,
+        "savings_vs_none_eur": 9021840.0
+      },
+      "gbt_thr_050": {
+        "total_cost_eur": 4765420.0,
+        "fn_cost_eur": 4447200.0,
+        "fp_cost_eur": 318220.0,
+        "hitl_cost_eur": 0.0,
+        "catch_rate_pct": 66.77,
+        "missed_hours": 3706.0,
+        "false_alert_hours": 2273.0,
+        "hitl_hours": 0,
+        "direct_alert_hours": 9720,
+        "hitl_pct": 0.0,
+        "savings_vs_none_pct": 64.39,
+        "savings_vs_none_eur": 8618180.0
+      },
+      "gbt_bayes_optimal": {
+        "total_cost_eur": 2560340.0,
+        "fn_cost_eur": 1195200.0,
+        "fp_cost_eur": 1365140.0,
+        "hitl_cost_eur": 0.0,
+        "catch_rate_pct": 91.07,
+        "missed_hours": 996.0,
+        "false_alert_hours": 9751.0,
+        "hitl_hours": 0,
+        "direct_alert_hours": 19908,
+        "hitl_pct": 0.0,
+        "savings_vs_none_pct": 80.87,
+        "savings_vs_none_eur": 10823260.0
+      },
+      "mondrian_hitl": {
+        "total_cost_eur": 2487547.0,
+        "fn_cost_eur": 1143540.0,
+        "fp_cost_eur": 1222732.0,
+        "hitl_cost_eur": 121275.0,
+        "catch_rate_pct": 91.46,
+        "missed_hours": 953.0,
+        "false_alert_hours": 8733.8,
+        "hitl_hours": 4851,
+        "direct_alert_hours": 17749,
+        "hitl_pct": 7.38,
+        "savings_vs_none_pct": 81.41,
+        "savings_vs_none_eur": 10896053.0
+      }
+    },
+    "threshold_sweep": [
+      {
+        "threshold": 0.05,
+        "total_cost_eur": 2726320.0,
+        "catch_rate_pct": 94.2,
+        "false_alert_hours": 13928.0
+      },
+      {
+        "threshold": 0.1,
+        "total_cost_eur": 2572780.0,
+        "catch_rate_pct": 91.21,
+        "false_alert_hours": 9977.0
+      },
+      {
+        "threshold": 0.15,
+        "total_cost_eur": 2616140.0,
+        "catch_rate_pct": 88.68,
+        "false_alert_hours": 7861.0
+      },
+      {
+        "threshold": 0.2,
+        "total_cost_eur": 2769460.0,
+        "catch_rate_pct": 86.02,
+        "false_alert_hours": 6419.0
+      },
+      {
+        "threshold": 0.25,
+        "total_cost_eur": 2960300.0,
+        "catch_rate_pct": 83.43,
+        "false_alert_hours": 5305.0
+      },
+      {
+        "threshold": 0.3,
+        "total_cost_eur": 3235460.0,
+        "catch_rate_pct": 80.43,
+        "false_alert_hours": 4399.0
+      },
+      {
+        "threshold": 0.35,
+        "total_cost_eur": 3510420.0,
+        "catch_rate_pct": 77.67,
+        "false_alert_hours": 3723.0
+      },
+      {
+        "threshold": 0.4,
+        "total_cost_eur": 3910520.0,
+        "catch_rate_pct": 74.11,
+        "false_alert_hours": 3178.0
+      },
+      {
+        "threshold": 0.45,
+        "total_cost_eur": 4287480.0,
+        "catch_rate_pct": 70.77,
+        "false_alert_hours": 2682.0
+      },
+      {
+        "threshold": 0.5,
+        "total_cost_eur": 4765420.0,
+        "catch_rate_pct": 66.77,
+        "false_alert_hours": 2273.0
+      },
+      {
+        "threshold": 0.55,
+        "total_cost_eur": 5201740.0,
+        "catch_rate_pct": 63.12,
+        "false_alert_hours": 1901.0
+      },
+      {
+        "threshold": 0.6,
+        "total_cost_eur": 5773940.0,
+        "catch_rate_pct": 58.52,
+        "false_alert_hours": 1591.0
+      },
+      {
+        "threshold": 0.65,
+        "total_cost_eur": 6403980.0,
+        "catch_rate_pct": 53.53,
+        "false_alert_hours": 1317.0
+      },
+      {
+        "threshold": 0.7,
+        "total_cost_eur": 7224480.0,
+        "catch_rate_pct": 47.1,
+        "false_alert_hours": 1032.0
+      },
+      {
+        "threshold": 0.75,
+        "total_cost_eur": 8722580.0,
+        "catch_rate_pct": 35.46,
+        "false_alert_hours": 607.0
+      },
+      {
+        "threshold": 0.8,
+        "total_cost_eur": 10932580.0,
+        "catch_rate_pct": 18.55,
+        "false_alert_hours": 227.0
+      },
+      {
+        "threshold": 0.85,
+        "total_cost_eur": 12736100.0,
+        "catch_rate_pct": 4.9,
+        "false_alert_hours": 55.0
+      }
+    ]
+  },
+  "station_equity": {
+    "global_threshold": 0.25,
+    "target_cal_fpr_pct": 6.18,
+    "raw_delta_fpr_pp": 4.45,
+    "raw_delta_tpr_pp": 7.46,
+    "raw_verdict": "PASS",
+    "mit_delta_fpr_pp": 2.18,
+    "mit_delta_tpr_pp": 10.58,
+    "mit_verdict": "PASS",
+    "delta_fpr_reduction_pp": 2.27,
+    "zone_summary": {
+      "urban": {
+        "stations": 8,
+        "mean_prevalence_pct": 18.77,
+        "mean_raw_fpr_pct": 10.26,
+        "mean_raw_tpr_pct": 83.53,
+        "mean_mit_fpr_pct": 9.7,
+        "mean_mit_tpr_pct": 82.72
+      },
+      "suburban": {
+        "stations": 4,
+        "mean_prevalence_pct": 13.35,
+        "mean_raw_fpr_pct": 8.77,
+        "mean_raw_tpr_pct": 83.38,
+        "mean_mit_fpr_pct": 10.13,
+        "mean_mit_tpr_pct": 85.32
+      }
+    },
+    "stations": [
+      {
+        "station": "Aotizhongxin",
+        "zone": "urban",
+        "test_rows": 5565,
+        "prevalence_pct": 18.26,
+        "raw_fpr_pct": 9.94,
+        "raw_tpr_pct": 85.24,
+        "roc_auc": 0.9439,
+        "equal_fpr_threshold": 0.2515,
+        "mit_fpr_pct": 9.83,
+        "mit_tpr_pct": 85.24
+      },
+      {
+        "station": "Changping",
+        "zone": "suburban",
+        "test_rows": 5598,
+        "prevalence_pct": 13.77,
+        "raw_fpr_pct": 7.58,
+        "raw_tpr_pct": 86.25,
+        "roc_auc": 0.9541,
+        "equal_fpr_threshold": 0.1862,
+        "mit_fpr_pct": 9.59,
+        "mit_tpr_pct": 89.49
+      },
+      {
+        "station": "Dingling",
+        "zone": "suburban",
+        "test_rows": 5345,
+        "prevalence_pct": 11.67,
+        "raw_fpr_pct": 7.43,
+        "raw_tpr_pct": 85.58,
+        "roc_auc": 0.9539,
+        "equal_fpr_threshold": 0.1879,
+        "mit_fpr_pct": 9.6,
+        "mit_tpr_pct": 88.46
+      },
+      {
+        "station": "Dongsi",
+        "zone": "urban",
+        "test_rows": 5250,
+        "prevalence_pct": 20.93,
+        "raw_fpr_pct": 11.88,
+        "raw_tpr_pct": 82.35,
+        "roc_auc": 0.9301,
+        "equal_fpr_threshold": 0.291,
+        "mit_fpr_pct": 10.24,
+        "mit_tpr_pct": 80.89
+      },
+      {
+        "station": "Guanyuan",
+        "zone": "urban",
+        "test_rows": 5413,
+        "prevalence_pct": 18.66,
+        "raw_fpr_pct": 10.95,
+        "raw_tpr_pct": 82.28,
+        "roc_auc": 0.9339,
+        "equal_fpr_threshold": 0.269,
+        "mit_fpr_pct": 10.08,
+        "mit_tpr_pct": 81.09
+      },
+      {
+        "station": "Gucheng",
+        "zone": "urban",
+        "test_rows": 5500,
+        "prevalence_pct": 17.64,
+        "raw_fpr_pct": 9.36,
+        "raw_tpr_pct": 84.02,
+        "roc_auc": 0.9387,
+        "equal_fpr_threshold": 0.2536,
+        "mit_fpr_pct": 9.09,
+        "mit_tpr_pct": 83.81
+      },
+      {
+        "station": "Huairou",
+        "zone": "suburban",
+        "test_rows": 5553,
+        "prevalence_pct": 11.69,
+        "raw_fpr_pct": 9.05,
+        "raw_tpr_pct": 82.9,
+        "roc_auc": 0.9442,
+        "equal_fpr_threshold": 0.2187,
+        "mit_fpr_pct": 10.22,
+        "mit_tpr_pct": 84.44
+      },
+      {
+        "station": "Nongzhanguan",
+        "zone": "urban",
+        "test_rows": 5508,
+        "prevalence_pct": 19.12,
+        "raw_fpr_pct": 10.35,
+        "raw_tpr_pct": 83.76,
+        "roc_auc": 0.9378,
+        "equal_fpr_threshold": 0.2686,
+        "mit_fpr_pct": 9.81,
+        "mit_tpr_pct": 82.62
+      },
+      {
+        "station": "Shunyi",
+        "zone": "suburban",
+        "test_rows": 5298,
+        "prevalence_pct": 16.29,
+        "raw_fpr_pct": 11.03,
+        "raw_tpr_pct": 78.79,
+        "roc_auc": 0.9302,
+        "equal_fpr_threshold": 0.2462,
+        "mit_fpr_pct": 11.12,
+        "mit_tpr_pct": 78.91
+      },
+      {
+        "station": "Tiantan",
+        "zone": "urban",
+        "test_rows": 5570,
+        "prevalence_pct": 18.56,
+        "raw_fpr_pct": 10.05,
+        "raw_tpr_pct": 83.75,
+        "roc_auc": 0.9454,
+        "equal_fpr_threshold": 0.2542,
+        "mit_fpr_pct": 9.81,
+        "mit_tpr_pct": 83.66
+      },
+      {
+        "station": "Wanliu",
+        "zone": "urban",
+        "test_rows": 5608,
+        "prevalence_pct": 17.19,
+        "raw_fpr_pct": 9.24,
+        "raw_tpr_pct": 82.68,
+        "roc_auc": 0.9364,
+        "equal_fpr_threshold": 0.2374,
+        "mit_fpr_pct": 9.78,
+        "mit_tpr_pct": 83.2
+      },
+      {
+        "station": "Wanshouxigong",
+        "zone": "urban",
+        "test_rows": 5554,
+        "prevalence_pct": 19.81,
+        "raw_fpr_pct": 10.28,
+        "raw_tpr_pct": 84.18,
+        "roc_auc": 0.937,
+        "equal_fpr_threshold": 0.2961,
+        "mit_fpr_pct": 8.94,
+        "mit_tpr_pct": 81.27
+      }
+    ]
+  },
+  "explainability": {
+    "permutation_sample_size": 10000,
+    "baseline_roc_auc": 0.9407,
+    "permutation_top10": [
+      {
+        "feature": "pm25_t0",
+        "label_es": "PM2.5 actual (t0)",
+        "roc_auc_drop": 0.27328
+      },
+      {
+        "feature": "hour_cos",
+        "label_es": "Hora ciclo cos",
+        "roc_auc_drop": 0.00729
+      },
+      {
+        "feature": "month_cos",
+        "label_es": "Mes ciclo cos",
+        "roc_auc_drop": 0.00695
+      },
+      {
+        "feature": "wspm_t0",
+        "label_es": "Viento WSPM (t0)",
+        "roc_auc_drop": 0.00662
+      },
+      {
+        "feature": "temp_t0",
+        "label_es": "Temperatura (t0)",
+        "roc_auc_drop": 0.00235
+      },
+      {
+        "feature": "pm25_lag6h",
+        "label_es": "PM2.5 lag 6h",
+        "roc_auc_drop": 0.00185
+      },
+      {
+        "feature": "hour_sin",
+        "label_es": "Hora ciclo sin",
+        "roc_auc_drop": 0.00146
+      },
+      {
+        "feature": "wd_cos",
+        "label_es": "Direccion viento cos",
+        "roc_auc_drop": 0.00138
+      },
+      {
+        "feature": "month_sin",
+        "label_es": "Mes ciclo sin",
+        "roc_auc_drop": 0.00097
+      },
+      {
+        "feature": "so2_t0",
+        "label_es": "SO2 actual (t0)",
+        "roc_auc_drop": 0.0008
+      }
+    ],
+    "severe_smog_case": {
+      "station": "Wanshouxigong",
+      "timestamp_t0": "2016-11-26 04:00",
+      "pm25_t0_ug_m3": 233.0,
+      "pm25_t6_actual_ug_m3": 344.0,
+      "actual_red_alert": 1,
+      "gbt_platt_prob": 0.7889,
+      "irls_prob": 0.6688,
+      "irls_intercept": -3.0238,
+      "irls_total_log_odds": 0.7026,
+      "features": {
+        "pm25_t0": 233.0,
+        "pm10_t0": 261.0,
+        "so2_t0": 31.0,
+        "no2_t0": 117.0,
+        "co_t0": 4200.0,
+        "o3_t0": 6.0,
+        "temp_t0": -0.5,
+        "pres_t0": 1017.3,
+        "dewp_t0": -4.0,
+        "dewpoint_spread": 3.5,
+        "rain_t0": 0.0,
+        "wspm_t0": 1.1,
+        "wd_sin": 0.9239,
+        "wd_cos": 0.3827,
+        "hour_sin": 0.866,
+        "hour_cos": 0.5,
+        "month_sin": -0.866,
+        "month_cos": 0.5,
+        "pm25_lag6h": 345.0,
+        "pm25_lag24h": 170.0,
+        "pm25_delta6h": -112.0,
+        "pm25_roll6h_mean": 314.6667,
+        "is_urban": 1.0
+      },
+      "waterfall_top10": [
+        {
+          "feature": "pm25_t0",
+          "label_es": "PM2.5 actual (t0)",
+          "raw_value": 233.0,
+          "log_odds": 2.9646
+        },
+        {
+          "feature": "pm25_lag6h",
+          "label_es": "PM2.5 lag 6h",
+          "raw_value": 345.0,
+          "log_odds": 2.9636
+        },
+        {
+          "feature": "co_t0",
+          "label_es": "CO actual (t0)",
+          "raw_value": 4200.0,
+          "log_odds": -1.3649
+        },
+        {
+          "feature": "pm25_delta6h",
+          "label_es": "Cambio PM2.5 6h",
+          "raw_value": -112.0,
+          "log_odds": -0.7526
+        },
+        {
+          "feature": "pm25_roll6h_mean",
+          "label_es": "Media movil PM2.5 6h",
+          "raw_value": 314.67,
+          "log_odds": -0.725
+        },
+        {
+          "feature": "month_cos",
+          "label_es": "Mes ciclo cos",
+          "raw_value": 0.5,
+          "log_odds": 0.4252
+        },
+        {
+          "feature": "dewpoint_spread",
+          "label_es": "Diferencial T-Td",
+          "raw_value": 3.5,
+          "log_odds": 0.3693
+        },
+        {
+          "feature": "hour_cos",
+          "label_es": "Hora ciclo cos",
+          "raw_value": 0.5,
+          "log_odds": -0.273
+        },
+        {
+          "feature": "no2_t0",
+          "label_es": "NO2 actual (t0)",
+          "raw_value": 117.0,
+          "log_odds": 0.2728
+        },
+        {
+          "feature": "hour_sin",
+          "label_es": "Hora ciclo sin",
+          "raw_value": 0.87,
+          "log_odds": -0.2232
+        }
+      ]
+    }
+  },
+  "ledger": {
+    "valid": true,
+    "rows": 67,
+    "head_hash": "0597d9b6f6eb8c220ffd85704ac322e549d4ed8ca08d7336ad5af1db61d03c72"
+  },
+  "charts": [
+    "air_smog_leakage_and_spatial.png",
+    "air_conformal_and_health_pnl.png",
+    "air_stations_and_explain.png"
+  ]
+}

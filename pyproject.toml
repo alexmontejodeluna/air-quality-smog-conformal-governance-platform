@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "air-quality-smog-conformal-governance-platform"
+version = "1.0.0"
+description = "Spatiotemporal air-quality Red Alert forecasting, co-pollutant leakage auditing, Mondrian conformal prediction, spatial equity governance, and EU Air Quality Directive 2024/2881 / WHO AQG decision platform on UCI #501 Beijing Multi-Site Air Quality (420,768 real hourly observations)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Alejandro Montejo de Luna" }]
+dependencies = [
+  "numpy>=1.26",
+  "pydantic>=2.6",
+  "fastapi>=0.110",
+  "uvicorn>=0.27",
+  "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "httpx>=0.27"]
+
+[project.scripts]
+air-ai = "air_quality_ai.cli.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

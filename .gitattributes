@@ -1,0 +1,14 @@
+*.zip binary
+*.gz binary
+*.sqlite binary
+*.png binary
+results/*.csv -text
+data/raw/*.csv -text
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.toml text eol=lf
+*.json text eol=lf
+*.html text eol=lf
+*.txt text eol=lf

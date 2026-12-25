@@ -1,0 +1,30 @@
+{
+  "station": "Wanshouxigong",
+  "timestamp_t0": "2016-11-26 04:00",
+  "note": "Real UCI #501 winter severe-smog episode (PM2.5 t+6h actual = 344.0 ug/m3).",
+  "features": {
+    "pm25_t0": 233.0,
+    "pm10_t0": 261.0,
+    "so2_t0": 31.0,
+    "no2_t0": 117.0,
+    "co_t0": 4200.0,
+    "o3_t0": 6.0,
+    "temp_t0": -0.5,
+    "pres_t0": 1017.3,
+    "dewp_t0": -4.0,
+    "dewpoint_spread": 3.5,
+    "rain_t0": 0.0,
+    "wspm_t0": 1.1,
+    "wd_sin": 0.9239,
+    "wd_cos": 0.3827,
+    "hour_sin": 0.866,
+    "hour_cos": 0.5,
+    "month_sin": -0.866,
+    "month_cos": 0.5,
+    "pm25_lag6h": 345.0,
+    "pm25_lag24h": 170.0,
+    "pm25_delta6h": -112.0,
+    "pm25_roll6h_mean": 314.6667,
+    "is_urban": 1.0
+  }
+}
